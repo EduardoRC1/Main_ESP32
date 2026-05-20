@@ -1,0 +1,17 @@
+# Cerebro Central: Archivos de Cabecera (.h)
+
+Esta carpeta contiene los "diccionarios" de nuestro robot. Cada archivo `.h` define las variables, estructuras y funciones que los archivos `.cpp` correspondientes van a utilizar.
+
+### Mapa de Archivos:
+
+* **`Comunicacion.h`**: Maneja la conexión de radio ESP-NOW para recibir datos inalámbricos de la cámara.
+* **`ControlPID.h`**: Matemáticas para que el robot acelere y frene suavemente sin patinar.
+* **`Estrategia.h`**: El cerebro del juego. Contiene la máquina de estados (Defensa, Interceptar, Despejar) y los límites virtuales (Geocerca) de la cancha.
+* **`Motores.h`**: Define los pines que van a los drivers BTS7960 y las funciones para mover las llantas.
+* **`Odometria.h`**: La matemática GPS del robot. Usa los encoders (JGB37) para saber sus coordenadas X y Y exactas.
+* **`ProtocoloEspNow.h`**: ¡MUY IMPORTANTE! Es el "idioma" que hablan la cámara y el cerebro. Este archivo debe ser **idéntico** al que está en la carpeta de la cámara.
+* **`Sensores.h`**: Define los pines y funciones para la brújula BNO055, los láseres VL53L0X y el sensor de línea QTR-8A.
+
+---
+**Nota para el equipo:** Nunca escriban lógica de programación (como bucles `while` o `if`) en estos archivos. Solo declaren las funciones aquí y escriban la lógica en la carpeta `src`.
+--- 
